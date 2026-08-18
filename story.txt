@@ -1,0 +1,15 @@
+One day, <name> went to the <place> with <person>.
+
+They saw a <animal> carrying a <thing>.
+
+The <animal> looked <feeling> and suddenly started to <action>.
+
+<name> became <feeling> and decided to <action>.
+
+Then, the <animal> dropped the <thing> and ran to the <place>.
+
+<name> and <person> started to <action>.
+
+After that, they went home and ate <food>.
+
+It was a <feeling> but <adjective> day!
