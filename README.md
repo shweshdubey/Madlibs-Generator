@@ -32,13 +32,13 @@ Mad-Libs/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/mad-libs.git
+git clone https://github.com/shweshd/Madlibs-Generator.git
 ```
 
 ### 2. Navigate to the project folder
 
 ```bash
-cd mad-libs
+cd Madlibs-Generator
 ```
 
 ### 3. Make sure the files are in the same folder
